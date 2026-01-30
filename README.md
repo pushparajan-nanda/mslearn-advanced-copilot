@@ -77,3 +77,48 @@ Privacy information can be found at https://privacy.microsoft.com/en-us/
 
 Microsoft and any contributors reserve all other rights, whether under their respective copyrights, patents,
 or trademarks, whether by implication, estoppel or otherwise.
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Python 3.10+
+- [pip](https://pip.pypa.io/en/stable/)
+- (Recommended) [VS Code Dev Containers](https://code.visualstudio.com/docs/devcontainers/containers) or [GitHub Codespaces](https://github.com/features/codespaces)
+
+### Installation
+
+1. **Clone the repository:**
+   ```sh
+   git clone https://github.com/MicrosoftDocs/mslearn-advanced-copilot.git
+   cd mslearn-advanced-copilot
+   ```
+
+2. **Install dependencies:**
+   ```sh
+   pip install -r requirements.txt
+   ```
+
+### Running the Application
+
+Start the FastAPI server with:
+
+```sh
+uvicorn main:app --reload
+```
+
+The API will be available at [http://localhost:8000](http://localhost:8000).
+
+- Visit [http://localhost:8000/docs](http://localhost:8000/docs) for interactive API documentation.
+
+### Running Tests
+
+To run the tests, use:
+
+```sh
+pytest
+```
+
+---
+
+For development in a container, open this repo in [GitHub Codespaces](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot) or use the provided `.devcontainer` configuration with VS Code.

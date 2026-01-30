@@ -13,3 +13,10 @@ def test_countries():
     response = client.get("/countries")
     assert response.status_code == 200
     assert sorted(response.json()) == ["England", "France", "Germany", "Italy", "Peru", "Portugal", "Spain"]
+
+
+def test_cities_of_spain():
+    response = client.get("/countries/Spain/cities")
+    assert response.status_code == 200
+    # Spain has only Seville as city in the data
+    assert response.json() == ["Seville"]
